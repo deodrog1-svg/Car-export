@@ -372,6 +372,32 @@ Things that are often forgotten. Always check them:
   [VERIFY]; Georgia: excise since 02.04, re-export fee 450 ₾ since 16.11; Russia: utilization draft of 10.11 still a draft, +10% from
   01.01.2027 per decree № 1713). autobridge.ge Kona 1.6 HEV 2021 "in Korea": excise 960 ₾ (hybrid −60%, vs 2 400 ₾ for 1.6 petrol)
   ✓ matches the hybrid rule already in `georgia.json`.
+- **2026-11-29, all markets (youcar cards created 29.11 Seoul 03:18–03:26, rate 457.48 ₸/$; findings only, code, country JSON and
+  `costs.json` not changed):**
+  (1) **FX:** NBK official rate 29.11.2026 = 458.13 ₸/$ (unchanged vs 28.11; EUR 502.29 ₸, KRW 34.35 ₸/100 → ≈1 334 ₩/$, RUB 5.58 ₸,
+  KGS 5.24 ₸, GEL 178.96 ₸; https://nationalbank.kz/rss/get_rates.cfm?fdate=29.11.2026). Vs `costs.json`: KZT +0.7%, KRW −0.1%,
+  EUR +0.5%, RUB −0.4%, KGS 0%, GEL −1.3% (NBK cross) → all under 1.5%, no update.
+  (2) **Kazakhstan rules:** budget law 2027–2029 still not signed in search results on 29.11 → MRP 4 693 ₸ stays a draft [VERIFY
+  akorda.kz / adilet]. Order № 293 (Euro-5, ≤5 yrs, from 30.12.2026): nothing new. EPTS ≤5 yrs (Minpromstroy order of 23.09.2026,
+  in force ≈26–28.09) is old news, already in `kazakhstan.json`. Profile unchanged.
+  (3) **ETS checks — all five fixed-rate lines match our table; youcar converts € at ≈1.127 $/€** (NBK cross on 29.11 = 1.096 $/€,
+  so youcar's € lines are ≈2.8% higher than an NBK-based calculation): Grandeur GN7 2.5 2024 (2 497 cm³ × 3.5 € "до 3 лет, не менее")
+  $9 852 ✓; Sorento 2.2D 2024 (2 151 × 3.5 €) $8 495 ✓; K5 2.0 LPI 2025 (1 999 × 3.5 €) $7 898 ✓; AMG GT 43 2023 (2 999 × 3 €, 3–5 yrs)
+  $10 140 ✓; G90 3.5T 2023 (3 470 × 3.6 €) $14 058 ✓.
+  (4) **"до 3 лет · 50%" lines again follow no single base:** E 300 2024 $15 454 = 33% of $46 198; 523d 2025 $27 694 = 61% of
+  $45 440; Sonata 1.6T 2025 $9 257 = 46% of $20 221. **BMW 630i GT 2024 card: $40 184 = 96% of $41 654 → treated as broken data, not
+  added** (same as E 200 on 28.11). Keep quoting new-car ETS with [VERIFY base].
+  (5) **Registration tiers seen on youcar 29.11 (KZT):** 2026 → 1 082; 2025 → 216 250 (50 MRP); 2024 and older → 2 162 500 (500 MRP).
+  Our profile gives the same three amounts by age. **New: youcar charges hybrids half:** Kona HEV 2025 → 108 125, XM3 E-Tech HEV
+  2022 → 1 081 250. Our profile halves only EV (`fuel: ev`), so for hybrids our quote may be higher by up to ≈1.08 M ₸ [VERIFY with
+  the Tax Code / spec-TsON before changing `kazakhstan.json`]. Hybrid ETS lines are also low: Kona HEV 2025 $3 170 (14% of price),
+  XM3 HEV 2022 $2 115 (14%) [VERIFY base].
+  (6) **EV:** Ray EV 2026 ($20 070) — ETPS $2 000, recycling 0, registration 1 082 ₸ → 12.72 M ₸ (×1.39). Our profile uses the
+  ETT 15% + VAT 16% route for EV (≈31% ≈ $6 200 here) → for a cheap new EV our quote may be ≈$4 000 higher than youcar's [VERIFY which
+  regime youcar applies].
+  (7) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 29.11. KG body-ban extension still not signed (№ 357 expired 22.11
+  [VERIFY]). Georgia autobridge.ge C 220 2016 "in Korea": excise 9 900 ₾ = 2 200 cm³ × 4.5 ₾ (older than 6 yrs) ✓ `georgia.json`;
+  Sportage 1.6 HEV 2022: excise 960 ₾ (−60% hybrid) ✓. Russia: +10–20% recycling from 01.01.2027 (already noted), draft of 10.11 idle.
 - **2026-11-04, Kyrgyzstan sanity check:** an exporter's published itemized example (SH GLOBAL, 10.04.2026) — Tucson 2.0 2022,
   FOB $15 500 → ≈$25 430 landed in Bishkek (ETS €2.7/cm³ ≈ $5 830). Our calculator: $26 608 (+4.6%); the ETS line matches, the gap is
   freight ($3 000 vs $2 300) and our $800 service fee. The Kyrgyzstan profile is in the right range.
