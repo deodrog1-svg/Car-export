@@ -398,6 +398,29 @@ Things that are often forgotten. Always check them:
   (7) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 29.11. KG body-ban extension still not signed (№ 357 expired 22.11
   [VERIFY]). Georgia autobridge.ge C 220 2016 "in Korea": excise 9 900 ₾ = 2 200 cm³ × 4.5 ₾ (older than 6 yrs) ✓ `georgia.json`;
   Sportage 1.6 HEV 2022: excise 960 ₾ (−60% hybrid) ✓. Russia: +10–20% recycling from 01.01.2027 (already noted), draft of 10.11 idle.
+- **2026-11-30, all markets (youcar cards created 30.11 Seoul 03:12–03:19, rate 457.48 ₸/$; findings only, code, country JSON and
+  `costs.json` not changed):**
+  (1) **FX:** NBK official rate 30.11.2026 = 458.13 ₸/$ (EUR 502.29 ₸, KRW 34.35 ₸/100 → ≈1 334 ₩/$, RUB 5.58 ₸, KGS 5.24 ₸,
+  GEL 178.96 ₸; https://nationalbank.kz/rss/get_rates.cfm?fdate=30.11.2026). CBR 28.11: 82.2732 ₽/$, 90.2948 ₽/€ (→0.911 €/$),
+  61.2744 ₽/1000 ₩ (→≈1 343 ₩/$), 94.0803 ₽/100 сом (→87.45 сом/$), 31.7449 ₽/₾ (→2.592 ₾/$) (cbr-xml-daily.ru). Vs `costs.json`:
+  KZT +0.7%, KRW +0.6%, EUR +0.3%, RUB −0.2%, KGS 0%, GEL −0.1% → all under 1.5%, no update.
+  (2) **Kazakhstan rules:** budget law 2027–2029 still not signed in search results on 30.11 (only Kurultai adoption 18.11; last
+  year's budget was signed 08.12.2025) → MRP 4 693 ₸ stays a draft [VERIFY]. Order № 293 (Euro-5, ≤5 yrs): spinform card still
+  "не вступил в действие", start 30.12.2026 — nothing new. `kazakhstan.json` unchanged.
+  (3) **Old cars via ИП (youcar 30.11, 2015–2018 stock):** fixed costs barely depend on car price. Passat 2.0 TSI 2018: $6 808 →
+  $21 330 (×3.13): registration 2 162 500 ₸ ($4 727) > "таможня (ИП)" $2 405; recycling 756 875 ₸; Korea $800 + freight $2 600 +
+  local services ≈$2 336. Grand Starex 2.5D 2018 $7 422 → $24 702 (×3.33, ИП customs $4 254). G80 3.3 2018 / G90 3.3T 2018:
+  recycling 2 486 875 ₸ (>3 L), ИП customs $5 524 / $5 582. The ИП customs line is far below physical-person ETS for 3–5 yrs
+  (E 220 d 2017 2.0 — $3 902 vs GV70 2022 2.2 at 2.7 €/cm³ — $6 566) [VERIFY how youcar computes the ИП line: duty+VAT on declared
+  value?]. Our calculator models physical-person ETS only → for >5-yr cars (ИП route) our quote is not comparable; say so to the client.
+  (4) **EV/hybrid registration:** Ioniq 6 2022 — registration 1 081 250 ₸ (half of 500 MRP), recycling 0, ETPS $4 643 (24% of
+  price, base not shown [VERIFY]). Niro HEV 2017 — registration 1 081 250 ₸ (half again for a hybrid) → second day in a row youcar
+  halves hybrids; our profile halves only EV [VERIFY in Tax Code before changing `kazakhstan.json`].
+  (5) **Carnival 2.2D 2021** shown without "только ИП" (17.27 M ₸, ETS 3–5 yrs 2.7 €/cm³ $6 566). After 30.12.2026 a 2021 car is
+  past 5 years from manufacture → check the build month before quoting it for a physical person.
+  (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules found on 30.11. KG body-ban extension: only the April/October drafts
+  (kaktus.media 08.04, economist.kg 20.10), no signed resolution [VERIFY cbd.minjust.gov.kg]. Georgia: no change since the 16.11
+  re-export fee. Russia: +10–20% recycling from 01.01.2027 already in the 2024 scale; draft rules of 10.11 still a draft.
 - **2026-11-04, Kyrgyzstan sanity check:** an exporter's published itemized example (SH GLOBAL, 10.04.2026) — Tucson 2.0 2022,
   FOB $15 500 → ≈$25 430 landed in Bishkek (ETS €2.7/cm³ ≈ $5 830). Our calculator: $26 608 (+4.6%); the ETS line matches, the gap is
   freight ($3 000 vs $2 300) and our $800 service fee. The Kyrgyzstan profile is in the right range.
