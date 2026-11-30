@@ -421,6 +421,35 @@ Things that are often forgotten. Always check them:
   (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules found on 30.11. KG body-ban extension: only the April/October drafts
   (kaktus.media 08.04, economist.kg 20.10), no signed resolution [VERIFY cbd.minjust.gov.kg]. Georgia: no change since the 16.11
   re-export fee. Russia: +10–20% recycling from 01.01.2027 already in the 2024 scale; draft rules of 10.11 still a draft.
+- **2026-12-01, all markets (youcar cards created 01.12 Seoul 03:23–03:31, rate 455.57 ₸/$ (was 457.48); findings only, code,
+  country JSON and `costs.json` not changed):**
+  (1) **FX:** NBK official rate 01.12.2026 = 456.94 ₸/$ (−1.19), EUR 498.20 ₸ (→0.9172 €/$), KRW 34.38 ₸/100 (→≈1 329 ₩/$),
+  RUB 5.55 ₸ (→≈82.3 ₽/$), KGS 5.23 ₸ (→≈87.4 сом/$), GEL 178.49 ₸ (→≈2.560 ₾/$)
+  (https://nationalbank.kz/rss/get_rates.cfm?fdate=01.12.2026). Vs `costs.json`: KZT +0.4%, EUR +1.0%, KRW −0.4%, RUB −0.2%,
+  KGS −0.1%, GEL −1.3% → all under 1.5%, no update. Watch GEL and EUR tomorrow.
+  (2) **Kazakhstan rules:** budget law 2027–2029 still not reported as signed on the morning of 01.12 (Kurultai adoption only;
+  last year's budget was signed 08–09.12.2025) → MRP 4 693 ₸ stays a draft [VERIFY]; `kazakhstan.json` `_upcoming_2027` unchanged.
+  Order № 293 (Euro-5, ≤5 yrs from manufacture, from 30.12.2026): nothing new.
+  (3) **"Таможня (ИП)" is not one formula.** Same age, same exporter, same day: BMW 620d GT 2021 (2.0 diesel, $20 472) → ИП customs
+  **$17 682 (86% of price)**; Hyundai Grandeur IG 3.0 LPI 2021 ($16 735) → **$3 790**; GLE 400 d Coupe 2020 (2.9 D, $40 259) →
+  $10 941; Cayenne 2019 (3.0, $37 291) → $13 486; G70 3.3T 2019 → $5 605; K9 3.8 2019 → $5 420. The smaller German engine pays the
+  most, so neither €/cm³ nor % of purchase price explains it → most likely a reference-value (справочная стоимость) base for German
+  cars [VERIFY with a broker]. Rule for quotes: never promise an ИП customs figure for a German car >5 yrs without a broker's
+  calculation; mark it [VERIFY]. Note: Grandeur 2021 is already "только на ИП" at youcar, while Carnival 2021 (30.11) was not →
+  youcar goes by build month; check the month on every 2021 car.
+  (4) **ETPS base for cars ≤3 yrs is not the purchase price at youcar.** E 300 4MATIC W214 2024: price $49 392, ETPS "до 3 лет · 50%"
+  = **$15 454** — exactly the same as the E 300 2024 priced $46 198 on 29.11 → implied base ≈$30.9 k (fixed per model). BMW 320i
+  2025: price $28 539, ETPS **$12 323** = minimum 5.5 €/cm³ × 1 998 cm³ (≈10 989 €), although 48% of the purchase price would give
+  ≈$13.7 k. Our calculator applies ETS to the purchase price → for young Germans our ETS line can be **higher** than youcar's by
+  $1–9 k. Do not "fix" the code; tell the client the base is the customs value accepted by the post (invoice vs reference value)
+  [VERIFY].
+  (5) **Checks that match our profile:** Rexton Sports Khan 2.2D 2023 — ETPS 3–5 yrs 2.7 €/cm³ = $6 558 ✓; registration 216 250 ₸
+  for a 2025 car and 2 162 500 ₸ for 2023–2024 ✓; recycling 2 486 875 ₸ for >3 L (G70 3.3T, K9 3.8) and 1 081 250 ₸ for 2–3 L ✓;
+  freight $2 600 per car in a pair, $2 800 for GLE ✓ (our $2 800).
+  (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 01.12. KG body-ban extension still a draft (economist.kg 20.10).
+  Georgia: autobridge.ge Sportage 1.6 HEV 2021 "located in Korea" — excise 960 ₾ (hybrid), duty 100 ₾, fee 150 ₾ ✓ `georgia.json`.
+  Russia: 2027 recycling indexation follows decree № 1255 (2024 schedule); new rules for the personal-use rate (register within a
+  month, own ≥1 year) still a draft — keep `russia.json` as is.
 - **2026-11-04, Kyrgyzstan sanity check:** an exporter's published itemized example (SH GLOBAL, 10.04.2026) — Tucson 2.0 2022,
   FOB $15 500 → ≈$25 430 landed in Bishkek (ETS €2.7/cm³ ≈ $5 830). Our calculator: $26 608 (+4.6%); the ETS line matches, the gap is
   freight ($3 000 vs $2 300) and our $800 service fee. The Kyrgyzstan profile is in the right range.
