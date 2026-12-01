@@ -450,6 +450,33 @@ Things that are often forgotten. Always check them:
   Georgia: autobridge.ge Sportage 1.6 HEV 2021 "located in Korea" — excise 960 ₾ (hybrid), duty 100 ₾, fee 150 ₾ ✓ `georgia.json`.
   Russia: 2027 recycling indexation follows decree № 1255 (2024 schedule); new rules for the personal-use rate (register within a
   month, own ≥1 year) still a draft — keep `russia.json` as is.
+- **2026-12-02, all markets (youcar cards created 02.12 Seoul 03:36–03:46, rate 452.24 ₸/$ (was 455.57); findings only, code,
+  country JSON and `costs.json` not changed):**
+  (1) **FX:** NBK official rate 02.12.2026 = 455.58 ₸/$ (−1.36), EUR 497.45 ₸ (→0.9158 €/$), KRW 34.33 ₸/100 (→≈1 327 ₩/$),
+  RUB 5.49 ₸ (→≈83.0 ₽/$), KGS 5.21 ₸ (→≈87.4 сом/$), GEL 178.03 ₸ (→≈2.559 ₾/$)
+  (https://nationalbank.kz/rss/get_rates.cfm?fdate=02.12.2026). Vs `costs.json`: KZT +0.1%, EUR +0.9%, KRW −0.6%, RUB +0.7%,
+  KGS 0%, GEL −1.4% → all under 1.5%, no update. GEL is close to the threshold: re-check tomorrow.
+  (2) **Kazakhstan rules:** budget law 2027–2029 still not reported as signed (search 01–02.12; Kurultai adoption 18.11 only) →
+  MRP 4 693 ₸ stays a draft [VERIFY]; `_upcoming_2027` unchanged. Order № 293 (from 30.12.2026): nothing new, 28 days left.
+  (3) **"Таможня (ИП)" again:** KGM Korando 1.5T 2021 ($12 938) and Hyundai Avante 1.6 2020 ($10 731) both show exactly **$1 924**;
+  Kia Mohave 3.0D 2021 ($21 310) → $3 877; **Audi SQ5 3.0 2021 ($30 443) → $11 076** (≈2.9× the Mohave with the same 3.0 L).
+  Same pattern as 01.12 (620d vs Grandeur): German >5-yr cars pay a much higher ИП customs line → reference value base [VERIFY with a
+  broker]. Keep the rule: no ИП customs promise for a German car >5 yrs without a broker's calculation.
+  (4) **ETPS for ≤3 yrs is below the formula on the purchase price:** GLE 450 d Coupe 2023 ($64 312) → $25 105, label "не менее
+  7,5 €/см³" (48% of price would be ≈$30.9 k; 7.5 €/cm³ × 2 989 ≈ €22.4 k ≈ $24.5–25.3 k → youcar took the minimum). Golf GTI 2024
+  ($26 258) → $8 500 with label "50%" — below both 48% of price ($12.6 k) and 5.5 €/cm³ (≈$12 k) [VERIFY, may be an error on the
+  card]. Morning 1.0 2025 ($9 666) → $2 845 = 2.5 €/cm³ minimum, while 54% of price would be ≈$5.2 k. Our calculator (ETS on the
+  purchase price) will be higher on these lines; explain the customs-value base to the client, do not change the code.
+  (5) **Checks that match our profile:** BMW 320i 2022 — 3–5 yrs 2.7 €/cm³ = $6 085 ✓; Sportage 1.6T 2022 — 2.5 €/cm³ = $4 521 ✓;
+  registration 216 250 ₸ for a 2025 car (Morning) and 2 162 500 ₸ for 2024 and older (Golf 2024, GLE 2023) ✓; recycling
+  324 375 ₸ up to 1.0 L, 756 875 ₸ 1.0–2.0 L, 1 081 250 ₸ 2–3 L ✓; freight $2 600 per car in a pair, $2 800 for Mohave/GLE ✓.
+  (6) **Korea, MOTIR November 2026 (published 01.12):** car exports ≈$6.23 bn (−2.8% y/y); **used-car exports −49.5%** (ministry:
+  import restrictions in main markets + high base); new cars up; reported by region: CIS ≈−61%, Middle East ≈−34% [VERIFY: figures
+  from a garbled Nate/Josei Ilbo copy, check the MOTIR press release]. Expect cheaper used-car prices on Korean auctions for
+  export-heavy models; do not change `korea_side_krw`.
+  (7) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 02.12. KG body ban (№ 357) expired 22.11.2026; extension still only
+  the 20.10 draft (economist.kg) [VERIFY cbd.minjust.gov.kg]. Georgia: no changes since excise of 02.04.2026. Russia: recycling
+  +10–20% from 01.01.2027 per decree № 1255 schedule, the ≤160 hp personal-use rate stays → keep `russia.json` as is.
 - **2026-11-04, Kyrgyzstan sanity check:** an exporter's published itemized example (SH GLOBAL, 10.04.2026) — Tucson 2.0 2022,
   FOB $15 500 → ≈$25 430 landed in Bishkek (ETS €2.7/cm³ ≈ $5 830). Our calculator: $26 608 (+4.6%); the ETS line matches, the gap is
   freight ($3 000 vs $2 300) and our $800 service fee. The Kyrgyzstan profile is in the right range.
