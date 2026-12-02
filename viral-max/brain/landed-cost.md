@@ -450,6 +450,32 @@ Things that are often forgotten. Always check them:
   Georgia: autobridge.ge Sportage 1.6 HEV 2021 "located in Korea" — excise 960 ₾ (hybrid), duty 100 ₾, fee 150 ₾ ✓ `georgia.json`.
   Russia: 2027 recycling indexation follows decree № 1255 (2024 schedule); new rules for the personal-use rate (register within a
   month, own ≥1 year) still a draft — keep `russia.json` as is.
+- **2026-12-03, all markets (youcar cards created 03.12 Seoul 03:17–03:25, rate 454.58 ₸/$ (was 452.24); findings only, code,
+  country JSON and `costs.json` not changed):**
+  (1) **FX (official, 03.12.2026):** NBK 454.49 ₸/$, EUR 493.30 ₸ (→0.9213 €/$), KRW 34.24 ₸/100 (→≈1 327 ₩/$)
+  (https://nationalbank.kz/rss/get_rates.cfm?fdate=03.12.2026); CBR 83.0426 ₽/$, 90.5746 ₽/€ (→0.9168 €/$), 62.6879 ₽/1000 ₩
+  (→≈1 325 ₩/$); NBG **2.5905 ₾/$** (nbg.gov.ge API, date 03.12). Vs `costs.json`: KZT −0.1%, KRW −0.6%, RUB +0.7%, KGS 0%,
+  **GEL −0.2%** (yesterday's −1.4% was the NBK tenge cross, not the official NBG rate), EUR +1.0% (CBR cross) to +1.5% (NBK cross)
+  → all at or under the ~1.5% threshold, no update. EUR is at the edge: re-check tomorrow.
+  (2) **Kazakhstan rules:** budget law 2027–2029 still not reported as signed on 03.12 (Kurultai adoption 18.11, zakon.kz; no
+  Akorda report found) → MRP 4 693 ₸ stays a draft [VERIFY]; `_upcoming_2027` unchanged. Order № 293 (from 30.12.2026): nothing
+  new, 27 days left.
+  (3) **"Таможня (ИП)" is not simply "German = expensive" (refines 01–02.12):** BMW 530i xDrive 2017 ($16 597) → **$2 858**;
+  Kia Carnival 2.2D 2018 ($13 703) → $2 377; Mercedes E 300 2019 ($13 558) → $5 142; GLC 220 d 2020 ($26 469) → $5 590;
+  MINI Countryman SD 2021 ($17 519) → $4 848; Hyundai Palisade 2.2D 2021 ($19 004) → $5 537; **Audi Q8 3.0 2021 ($36 942) →
+  $12 546**. Neither brand nor engine size explains it (Palisade 2.2 > Mohave 3.0 of 02.12) → most likely the reference value
+  of the model and age [VERIFY with a broker]. Rule stays: no ИП customs promise for a >5-yr car without a broker's calculation.
+  (4) **Checks that match our profile (3–5 yrs):** Sonata 2.0 2022 → 2.7 €/cm³ = $6 057 ✓; Sorento 2.2D 2022 → $6 514 ✓;
+  KGM Torres 1.5T 2022 → **1.7 €/cm³** = $2 886 ✓ (our band cc_max 1501). youcar converts EUR at ≈0.89 €/$ (≈1.12 $/€), our
+  file 0.9079 → our ETPS lines are ≈2% lower on 3–5-yr cars [VERIFY which EUR rate customs applies]. Registration 2 162 500 ₸
+  (500 MRP) for 2022 and older ✓; recycling 756 875 ₸ (1–2 L) and 1 081 250 ₸ (2–3 L) ✓; freight $2 600–2 800 per car ✓.
+  (5) **Korea, MOTIR press release checked (01.12.2026, "2026년 11월 수출입 동향", motir.go.kr/kor/article/ATCL3f49a5a8c/172476):**
+  autos $6.23 bn (−2.8%), "신차는 증가했으나, 중고차 감소 영향으로 전체적으로 감소". **The release text gives no used-car %:**
+  the −49.5% stays [VERIFY] (maybe in the .hwpx attachment, not opened). Autos to the Middle East (1–25.11) $0.19 bn (−34%); CIS
+  −28% is total exports, not cars → the "CIS −61%" from the garbled copy is not confirmed. `korea_side_krw` unchanged.
+  (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 03.12. KG body-ban extension: still no report [VERIFY]. Georgia:
+  no change since the excise of 02.04.2026. Russia: recycling +10–20% from 01.01.2027 per schedule, ≤160 hp personal-use rate
+  stays → `russia.json` as is.
 - **2026-12-02, all markets (youcar cards created 02.12 Seoul 03:36–03:46, rate 452.24 ₸/$ (was 455.57); findings only, code,
   country JSON and `costs.json` not changed):**
   (1) **FX:** NBK official rate 02.12.2026 = 455.58 ₸/$ (−1.36), EUR 497.45 ₸ (→0.9158 €/$), KRW 34.33 ₸/100 (→≈1 327 ₩/$),
