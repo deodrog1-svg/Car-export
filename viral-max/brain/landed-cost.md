@@ -476,6 +476,35 @@ Things that are often forgotten. Always check them:
   (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 03.12. KG body-ban extension: still no report [VERIFY]. Georgia:
   no change since the excise of 02.04.2026. Russia: recycling +10–20% from 01.01.2027 per schedule, ≤160 hp personal-use rate
   stays → `russia.json` as is.
+- **2026-12-04, all markets (youcar cards created 04.12 Seoul 03:36–03:43, rate 456.98 ₸/$ (was 454.58); code not changed;
+  `costs.json` EUR and `countries/kazakhstan.json` note updated):**
+  (1) **Kazakhstan budget law 2027–2029 SIGNED on 30.11.2026** (Akorda; sputnik.kz 30.11, newtimes.kz 30.11), in force 01.01.2027.
+  **MRP from 01.01.2027 = 4 693 ₸** (newtimes.kz 01.12; bizmedia.kz 01.12: registration ≤3 yrs 234 650 ₸, >3 yrs 2 346 500 ₸,
+  minimum 1 173 ₸). Stored in `countries/kazakhstan.json` → `_mrp_2027_signed` + `_upcoming_2027` as an UPCOMING value only: item
+  amounts (MRP 4 325 ₸) stay valid until 31.12.2026. On/after 01.01.2027 replace amounts in fee (6 MRP ≈ 28 158 ₸), recycling
+  (1–2 L 821 275 ₸, 2–3 L 1 173 250 ₸, >3 L 2 698 475 ₸) and registration. Law text on adilet not checked [VERIFY].
+  For any car released from customs after 31.12.2026 warn the client: ≈+250–300 тыс. ₸ on a 2 L car older than 3 years.
+  (2) **FX (official, 04.12.2026):** NBK 457.21 ₸/$, EUR 495.25 ₸ (→**0.9232 €/$**), KRW 34.62 ₸/100 (→≈1 321 ₩/$); CBR 82.838 ₽/$,
+  89.9289 ₽/€ (→0.9211 €/$), 62.4674 ₽/1000 ₩ (→≈1 326 ₩/$), KGS ≈87.45, GEL ≈2.5905. **EUR moved +1.7% (NBK) / +1.5% (CBR) vs 0.9079
+  → updated `costs.json` EUR to 0.9232 (NBK, the rate KZ customs applies).** Others within threshold, unchanged.
+  Note: youcar's ETPS lines imply ≈0.89–0.895 €/$ (Kona 1.6T 2023: 2.5 €/cm³ → $4 484; GV80 2.5T 2022: 3 €/cm³ → $8 359; Carnival
+  2.2D 2023: 2.7 €/cm³ → $6 493). After our update our per-cc lines are ≈3% LOWER than youcar's → their EUR rate is not the NBK
+  rate [VERIFY which rate/date customs uses: rate on the day of declaration].
+  (3) **Checks that match our profile:** Kona 1.6T 2023 and GV80 2.5T 2022 / Carnival 2.2D 2023 per-cc bands (2.5 / 3 / 2.7 €/cm³) ✓;
+  registration 2 162 500 ₸ for 2023 and older ✓, 216 250 ₸ for Sonata 2025 ✓; recycling 756 875 ₸ (1–2 L), 1 081 250 ₸ (2–3 L, also
+  for exactly 3.0 L AMG GLC 43), 2 486 875 ₸ (>3 L, G 63) ✓.
+  (4) **Open questions from today's cards:** (a) **Tucson HEV 2023 registration 1 081 250 ₸ (250 MRP)** — half of the 500 MRP that
+  the petrol Kona 2023 pays; our profile halves registration only for EVs [VERIFY whether hybrids get the half rate]. Its ETPS
+  $4 098 is below the 2.5 €/cm³ that Kona 1.6T (same 1 598 cc) pays [VERIFY]. (b) **VW Jetta 1.5 TSI 2024** (under 3 yrs, $17 373):
+  ETPS $5 856 = the 3.5 €/cm³ minimum, not 48% of the price (≈$8 339) → youcar's value base is again not the purchase price
+  [VERIFY]; and they charge 500 MRP registration for a 2024 car (Sonata 2025 → 50 MRP) — consistent with their "2027 logic" of 13.11.
+  (c) Renault Korea Arkana 1.6 2025 ($15 996): ETPS $10 555 (66% of price) — no formula found [VERIFY, not added to CSV].
+  (5) **Two identical Kona 1.6T 2023** (100 507 km vs 13 200 km): every fee and ETPS identical, the whole 2.73 млн ₸ difference is the
+  Korean price → in KZ the per-cc 3–5-yr regime makes the cleaner car only +20% at turnkey level (+47% in Korea).
+  (6) **Russia:** Minpromtorg draft on recycling fee (zr.ru 25.11; 24.kg 13.11): registration within 1 month, 12-month resale ban
+  counted from registration, cars imported via other EAEU states pay the duty difference; proposed start **12.05.2027** (draft).
+  Not law → `russia.json` unchanged. **Kyrgyzstan / Georgia:** no new signed rules found on 04.12 (KG body-ban extension still
+  unconfirmed [VERIFY]; Georgia unchanged since 02.04.2026).
 - **2026-12-02, all markets (youcar cards created 02.12 Seoul 03:36–03:46, rate 452.24 ₸/$ (was 455.57); findings only, code,
   country JSON and `costs.json` not changed):**
   (1) **FX:** NBK official rate 02.12.2026 = 455.58 ₸/$ (−1.36), EUR 497.45 ₸ (→0.9158 €/$), KRW 34.33 ₸/100 (→≈1 327 ₩/$),
