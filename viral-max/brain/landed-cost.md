@@ -476,6 +476,27 @@ Things that are often forgotten. Always check them:
   (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 03.12. KG body-ban extension: still no report [VERIFY]. Georgia:
   no change since the excise of 02.04.2026. Russia: recycling +10–20% from 01.01.2027 per schedule, ≤160 hp personal-use rate
   stays → `russia.json` as is.
+- **2026-12-05, all markets (youcar cards created 04.12 Seoul 21:34–22:06, rate 456.99 ₸/$; findings only, code, country JSON and
+  `costs.json` not changed):**
+  (1) **FX (official NBK, 05.12.2026):** 459.10 ₸/$, EUR 495.60 ₸ (→0.9264 €/$), KRW 34.72 ₸/100 (→≈1 322 ₩/$), RUB 5.54 ₸ (→≈82.87
+  ₽/$), GEL 179.41 ₸ (→≈2.559 ₾/$ cross; NBG official was 2.5905 on 03.12), KGS 5.25 ₸ (→≈87.4). Vs `costs.json`: KZT +0.9%, EUR
+  +0.3%, KRW −1.0%, RUB +0.5%, KGS 0% → all under 1.5%, no update.
+  (2) **Hybrid beats diesel in Almaty:** Santa Fe 1.6T HEV 2025 ($27 972) → 18.40 млн ₸; Sorento 2.2D 4WD 2023 ($22 761) → 20.10 млн ₸.
+  HEV lines: ETPS $4 654 (≈17% of price, below 48%/min per cc for <3 yrs [VERIFY]), recycling 756 875 ₸, **registration 108 125 ₸
+  (25 MRP = half of 50 MRP)**. Third youcar card where a hybrid gets the half registration rate (Tucson HEV 2023 on 04.12). Search of
+  the Tax Code (05.12) found no hybrid half-rate → still [VERIFY]; our profile halves registration only for EVs. Do not promise it.
+  (3) **Age band is by manufacture month, registration by year:** Sorento 2023 and Mohave 3.0D 2023 → "до 3 лет, не менее 3,5 €/см³"
+  (ETPS $8 379 / $11 505), Audi A3 2023 → "3–5 лет, 2,7 €/см³" ($5 978). All three pay 2 162 500 ₸ registration (500 MRP). Always get
+  the exact production month before quoting a 2023 car: the band switch is worth ≈$2–3 k on a 2.2 L.
+  (4) **Recycling for 2.2 L Sorento / 3.0 L Mohave = 1 081 250 ₸ (2–3 L) ✓; K8 3.5 LPI 2023 = 2 486 875 ₸ (>3 L) ✓**, ETPS 3–5 yrs
+  3.6 €/cm³ = $13 866 ✓ → K8 3.5 ($10 576 in Korea) lands at 18.44 млн ₸ (×3.82). Rule confirmed: no engines >3 L for Kazakhstan.
+  (5) **EVs (youcar):** BMW i4 M50 2023 ($46 748) ETPS $12 264 (≈26%), Ioniq 6 2022 ($22 607) ETPS $8 467 (≈37%); recycling 0,
+  registration 1 081 250 ₸ (half) ✓ with our EV profile. The ETPS % differs by car → youcar uses a value base, not price [VERIFY].
+  (6) **Small cars:** Casper 1.0 2024 ($12 645): ETPS $4 188 = "54% от стоимости" ✓ (≈33% of price → value base again), recycling
+  324 375 ₸ (≤1.0 L) ✓, registration 500 MRP for a 2024 car (their "2027 logic"). Seltos 1.6T 2023: 2.5 €/cm³ = $4 473 ✓. Both 12.8 млн ₸.
+  (7) **Rules:** KZ order on Euro-5 / ≤5 yrs for individuals in force 30.12.2026 (order number still not printed in news [VERIFY]);
+  MRP 2027 already stored as upcoming. KG body-ban extension still unconfirmed [VERIFY]. Georgia: no change since 02.04.2026. Russia:
+  only the scheduled +10–20% from 01.01.2027 and the draft of 10.11 → `russia.json` as is.
 - **2026-12-04, all markets (youcar cards created 04.12 Seoul 03:36–03:43, rate 456.98 ₸/$ (was 454.58); code not changed;
   `costs.json` EUR and `countries/kazakhstan.json` note updated):**
   (1) **Kazakhstan budget law 2027–2029 SIGNED on 30.11.2026** (Akorda; sputnik.kz 30.11, newtimes.kz 30.11), in force 01.01.2027.
