@@ -476,6 +476,23 @@ Things that are often forgotten. Always check them:
   (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 03.12. KG body-ban extension: still no report [VERIFY]. Georgia:
   no change since the excise of 02.04.2026. Russia: recycling +10–20% from 01.01.2027 per schedule, ≤160 hp personal-use rate
   stays → `russia.json` as is.
+- **2026-12-06, all markets (no new youcar cards: youcar.kz returned a browser-verification screen, not bypassed; findings only,
+  code, country JSON and `costs.json` not changed):**
+  (1) **FX (official NBK, 06.12.2026) = same as 05.12:** 459.10 ₸/$, EUR 495.60 ₸, KRW 34.72 ₸/100, RUB 5.54 ₸, KGS 5.25 ₸,
+  GEL 179.41 ₸. Vs `costs.json`: KZT +0.9%, EUR +0.3%, KRW −1.0%, RUB +0.5% → under 1.5%, no update.
+  (2) **Resale vs turnkey check (Kazakhstan):** kolesa.kz 05.12 — Palisade LX3 2.5T AWD 2025 (36 000 km, "из Кореи") asks
+  34.5 млн ₸ in Astana; youcar turnkey for a newer LX3 2.5T 4WD 2026 was 30.71 млн ₸ (20–21.11, ≈454 ₸/$). German resale "из Кореи":
+  530i G60 2025 — 38.0 млн ₸ (Karaganda), 520i G60 2024 — 30.0 млн ₸, E 350 4MATIC 2022 — 27.0 млн ₸ (Almaty). Use these as the
+  "market price" line next to our calculator result; they are asking prices, not deals. Add ≈276 тыс. ₸ (registration + recycling at
+  MRP 4 693) for anything cleared after 01.01.2027.
+  (3) **Korea purchase side (Herald 02.12, Q3 company reports):** K Car average auction price −15.4% y/y (4.51 млн ₩), retail −10.5%;
+  Glovis AutoBiz sell-through 60% → 49%; mid/full-size SUV (Palisade, Sorento) prices falling as export demand left. Used-car exports
+  Nov 2026 $460 млн (−49.5%). Do not lower `korea_side_krw` fees (they are services, not car prices); re-check real Encar/auction
+  prices per car before every quote instead of reusing old Korean prices.
+  (4) **Russia 160 hp cliff (exporter examples 03–05.12):** K5 2.0 2024 (160 hp) 3.21 млн ₽ vs Sorento 2.2D 2024 (194 hp) 6.326 млн ₽
+  (ASIA EXPRESS); Carnival 2.2D 2022 20.7 млн ₩ → 5.6 млн ₽ Vladivostok (×4.3, Korea Auto Trade). Consistent with `russia.json`.
+  (5) **Rules:** none changed. KZ Euro-5 / ≤5 yrs for individuals from 30.12.2026 (24 days; order number still not in news
+  [VERIFY]). KG body-ban extension unconfirmed [VERIFY]. Georgia: no change since 02.04.2026. Russia: scheduled +10–20% from 01.01.2027.
 - **2026-12-05, all markets (youcar cards created 04.12 Seoul 21:34–22:06, rate 456.99 ₸/$; findings only, code, country JSON and
   `costs.json` not changed):**
   (1) **FX (official NBK, 05.12.2026):** 459.10 ₸/$, EUR 495.60 ₸ (→0.9264 €/$), KRW 34.72 ₸/100 (→≈1 322 ₩/$), RUB 5.54 ₸ (→≈82.87
