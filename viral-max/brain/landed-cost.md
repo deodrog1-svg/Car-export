@@ -476,6 +476,23 @@ Things that are often forgotten. Always check them:
   (6) **Kyrgyzstan / Georgia / Russia:** no new signed rules on 03.12. KG body-ban extension: still no report [VERIFY]. Georgia:
   no change since the excise of 02.04.2026. Russia: recycling +10–20% from 01.01.2027 per schedule, ≤160 hp personal-use rate
   stays → `russia.json` as is.
+- **2026-12-07, all markets (youcar /katalog page 1 open again, 24 cards created 07.12 Seoul 03:23–03:30, rate ≈455.7 ₸/$
+  from the ₸/$ pair on the cards; individual card pages still behind a browser check → no Korea price or breakdown, not bypassed;
+  findings only, code, country JSON and `costs.json` not changed):**
+  (1) **FX (official NBK, 07.12.2026) = same as 05–06.12:** 459.10 ₸/$, EUR 495.60 ₸, KRW 34.72 ₸/100 (≈1 322 ₩/$), RUB 5.54 ₸.
+  Vs `costs.json`: KZT +0.9%, EUR +0.3%, KRW −1.0%, RUB +0.5% → under 1.5%, no update. youcar's own rate (≈455.7) is 0.7% below NBK.
+  (2) **Turnkey Almaty, same day, same exporter:** Palisade 3.8 2WD 2023 (103 477 km) — 21.41 млн ₸; Palisade 2.2D 2WD 2024
+  (50 818 km) — 23.93 млн ₸; Sorento 1.6T HEV 4WD 2024 (18 118 km) — 23.56 млн ₸. A >3 l engine (higher recycling fee) still lands
+  2.5 млн ₸ below the diesel one year newer → the cheap Korean price of big-engine SUVs (Herald 02.12: SUV prices falling) can beat
+  the fee penalty. Always run both engines in `/caption` before picking the video car.
+  (3) **Resale vs turnkey (Kazakhstan):** BMW 530i M Sport G30 2018 (138 670 km) — 12.55 млн ₸ turnkey (youcar 07.12) vs 530i xDrive
+  G30 2018 on kolesa.kz Shymkent 17.0 млн ₸ (05.12, asking price, xDrive, mileage not stated). Gap ≈4.45 млн ₸ but cars not identical
+  — show as "range", not "saving". Cars older than 5 years (2018–2021) = only via ИП already now; Euro-5 is added from 30.12.2026.
+  (4) **Russia (ASIA EXPRESS, post 67615 ≈06.12):** Sportage 2.0 2024 (184 hp per post) 4.03 млн ₽, GLB 250 2022 (224 hp) 4.59 млн ₽,
+  Audi A5 2.0 quattro 2021 (204 hp) 4.99 млн ₽ — all above 160 hp, consistent with commercial recycling in `russia.json`.
+  (5) **Rules:** none changed. KZ Euro-5 / ≤5 yrs for individuals from 30.12.2026 (23 days; order number still not in news, ministry
+  named differently — Mintrans vs Minpromstroy [VERIFY]). KG body-ban extension unconfirmed (only the 20.10 draft) [VERIFY]. Georgia: no
+  change since 02.04.2026. Russia: scheduled +10–20% from 01.01.2027; Minpromtorg EAEU draft (target 12.05.2027) still a draft.
 - **2026-12-06, all markets (no new youcar cards: youcar.kz returned a browser-verification screen, not bypassed; findings only,
   code, country JSON and `costs.json` not changed):**
   (1) **FX (official NBK, 06.12.2026) = same as 05.12:** 459.10 ₸/$, EUR 495.60 ₸, KRW 34.72 ₸/100, RUB 5.54 ₸, KGS 5.25 ₸,
